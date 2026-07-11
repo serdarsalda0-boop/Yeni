@@ -1,0 +1,25 @@
+# Laravel
+/vendor/
+/node_modules/
+.env
+.env.local
+.env.*.local
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
+package-lock.json
